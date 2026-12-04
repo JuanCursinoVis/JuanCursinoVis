@@ -27,7 +27,7 @@ jobs:
         uses: DuyetBKU/viz-pacman-github-profile@main
         with:
           github_user_name: JuanCursinoVis
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ secrets.PACMAN_TOKEN }}
           theme: react-dark
           music: 'false'
 
