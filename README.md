@@ -12,24 +12,32 @@ Software Developer | Full Stack Developer
 </div>
 
 🧑‍🚀 About Me
+
+<div align="center">
+
+Olá! Eu sou Juan Cursino, desenvolvedor de software apaixonado por tecnologia, programação e inovação.
+
+💻 Trabalho com desenvolvimento Full Stack, aplicações web e mobile.
+
+☁️ Tenho experiência com ambientes Cloud e bancos de dados.
+
+🚀 Estou sempre explorando novas tecnologias e criando soluções.
+
+</div>
+
 python
-class Juan:
-    def __init__(self):
-        self.name = "Juan Cursino"
-        self.role = "Software Developer"
-        self.languages = ["Python", "Java", "JavaScript"]
-        self.frontend = ["React", "Vue.js"]
-        self.mobile = ["React Native"]
-        self.backend = ["Node.js"]
-        self.databases = ["PostgreSQL", "Oracle", "SQL"]
-        self.cloud = ["AWS", "GCP", "Oracle Cloud"]
-        self.tools = ["Postman", "Insomnia"]
+class JuanCursino:
+    name = "Juan Cursino"
+    role = "Software Developer"
+    languages = ["Python", "Java", "JavaScript"]
+    frontend = ["React", "Vue.js"]
+    mobile = ["React Native"]
+    backend = ["Node.js"]
+    cloud = ["AWS", "GCP", "Oracle Cloud"]
+    databases = ["PostgreSQL", "Oracle", "SQL"]
 
-    def say_hi(self):
-        print("Welcome to my GitHub! 🚀")
-
-me = Juan()
-me.say_hi()
+    def motto(self):
+        return "Code. Create. Innovate. Repeat."
 
 💻 Tech Stack
 🐍 Languages & Backend
@@ -58,9 +66,13 @@ Also working with: SQL, Insomnia and Oracle Cloud.
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JuanCursinoVis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JuanCursinoVis&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanCursinoVis&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanCursinoVis&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=JuanCursinoVis&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -69,14 +81,6 @@ Also working with: SQL, Insomnia and Oracle Cloud.
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/JuanCursinoVis/JuanCursinoVis/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man Contribution Graph" />
-
-</div>
-
-🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/JuanCursinoVis/JuanCursinoVis/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
