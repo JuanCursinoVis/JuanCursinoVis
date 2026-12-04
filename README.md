@@ -1,6 +1,6 @@
 <div align="center">
 
-👨‍💻 Juan Cursino
+# 👨‍💻 Juan Cursino
 Software Developer | Full Stack Developer
 
 🚀 Transformando ideias em soluções através da tecnologia.
@@ -11,35 +11,24 @@ Software Developer | Full Stack Developer
 
 </div>
 
-🧑‍🚀 About Me
+## 🧑‍🚀 About Me
 
-<div align="center">
+Hey! I'm **Juan Cursino** 👋
 
-Olá! Eu sou Juan Cursino, desenvolvedor de software apaixonado por tecnologia, programação e inovação.
+💻 Software Developer passionate about technology, programming and innovation.
 
-💻 Trabalho com desenvolvimento Full Stack, aplicações web e mobile.
+🚀 Working with Full Stack Development, Web and Mobile Applications.
 
-☁️ Tenho experiência com ambientes Cloud e bancos de dados.
+☁️ Exploring Cloud Computing, Software Architecture and Database Management.
 
-🚀 Estou sempre explorando novas tecnologias e criando soluções.
+---
 
-</div>
+## 🎯 My Philosophy
 
-python
-class JuanCursino:
-    name = "Juan Cursino"
-    role = "Software Developer"
-    languages = ["Python", "Java", "JavaScript"]
-    frontend = ["React", "Vue.js"]
-    mobile = ["React Native"]
-    backend = ["Node.js"]
-    cloud = ["AWS", "GCP", "Oracle Cloud"]
-    databases = ["PostgreSQL", "Oracle", "SQL"]
+> Code. Create. Innovate. Repeat. 🚀
 
-    def motto(self):
-        return "Code. Create. Innovate. Repeat."
 
-💻 Tech Stack
+# 💻 Tech Stack
 🐍 Languages & Backend
 
 <p> <img src="https://skillicons.dev/icons?i=python,java,nodejs,js" /> </p>
@@ -62,7 +51,7 @@ class JuanCursino:
 
 Also working with: SQL, Insomnia and Oracle Cloud.
 
-📊 GitHub Analytics
+# 📊 GitHub Analytics
 
 <div align="center">
 
@@ -76,7 +65,9 @@ Also working with: SQL, Insomnia and Oracle Cloud.
 
 </div>
 
-👾 Pac-Man Contribution Graph
+
+
+# 👾 Pac-Man Contribution Graph
 
 <div align="center">
 
