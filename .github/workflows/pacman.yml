@@ -26,7 +26,7 @@ jobs:
       - name: Generate Pacman graph
         uses: DuyetBKU/viz-pacman-github-profile@main
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: JuanCursinoVis
           github_token: ${{ secrets.GITHUB_TOKEN }}
           theme: react-dark
           music: 'false'
