@@ -66,13 +66,13 @@ Also working with: SQL, Insomnia and Oracle Cloud.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JuanCursinoVis&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JuanCursinoVis&theme=tokyonight" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanCursinoVis&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuanCursinoVis&theme=tokyonight" alt="Top Languages" />
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=JuanCursinoVis&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=JuanCursinoVis&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
